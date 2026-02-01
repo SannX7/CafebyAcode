@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Kopi Senja Mobile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="app-header">
+        <div class="user-info">
+            <span>Halo,</span>
+            <strong>Pecinta Kopi 👋</strong>
+        </div>
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" placeholder="Cari menu favorit...">
+        </div>
+    </header>
+
+    <div class="categories">
+        <button class="cat-btn active">Semua</button>
+        <button class="cat-btn">Coffee</button>
+        <button class="cat-btn">Non-Coffee</button>
+        <button class="cat-btn">Snacks</button>
+    </div>
+
+    <main class="menu-container" id="menu-grid">
+        </main>
+
+    <div class="fab-cart" onclick="toggleCart()">
+        <i class="fas fa-shopping-bag"></i>
+        <span id="cart-count">0</span>
+    </div>
+
+    <nav class="bottom-nav">
+        <a href="#" class="nav-item active"><i class="fas fa-home"></i><span>Home</span></a>
+        <a href="#" class="nav-item"><i class="fas fa-heart"></i><span>Favorit</span></a>
+        <a href="#" class="nav-item"><i class="fas fa-clipboard-list"></i><span>Pesanan</span></a>
+        <a href="#" class="nav-item"><i class="fas fa-user"></i><span>Profil</span></a>
+    </nav>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <h3>Pesanan Kamu</h3>
+            <div id="cart-list"></div>
+            <hr>
+            <div class="total-box">
+                <span>Total:</span>
+                <span id="total-price">Rp 0</span>
+            </div>
+            <button class="btn-checkout">Pesan Sekarang</button>
+            <button class="btn-close" onclick="toggleCart()">Tutup</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
